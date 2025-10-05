@@ -44,6 +44,7 @@ current = true
 fov = 40.0
 
 [node name="World" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.270888, -0.254834, 0.94792)
 
 [node name="platform" parent="World" instance=ExtResource("6_sdmev")]
 transform = Transform3D(0.993085, 0, -0.117399, 0, 1, 0, 0.117399, 0, 0.993085, 0, 0, 0)
@@ -65,6 +66,9 @@ transform = Transform3D(0.966237, 0, -0.257656, 0, 1, 0, 0.257656, 0, 0.966237, 
 
 [node name="platform3" parent="World/platform3" instance=ExtResource("6_sdmev")]
 transform = Transform3D(0.966237, 0, -0.257656, 0, 1, 0, 0.257656, 0, 0.966237, -16.3594, -0.113238, 1.90319)
+
+[node name="platform3" parent="World/platform3/platform3" instance=ExtResource("6_sdmev")]
+transform = Transform3D(0.966236, 0, -0.257656, 0, 1, 0, 0.257656, 0, 0.966236, 7.24628, 1.70353, 0.149842)
 
 [node name="platform-medium" parent="World" instance=ExtResource("7_ixpj3")]
 transform = Transform3D(0.996134, 0, 0.0878512, 0, 1, 0, -0.0878512, 0, 0.996134, -3, 0, 0)
